@@ -125,6 +125,6 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
 
-**Arwin Alasvandian Shekari**  
-[GitHub](https://github.com/YOUR_USERNAME) | [LinkedIn](https://www.linkedin.com/in/YOUR_LINK)
+**Arvin Alasvandian Shekari**  
+[GitHub](https://github.com/arvin-alasvandian) | [LinkedIn](https://www.linkedin.com/in/arvin-alasvandian-shekari)
 
